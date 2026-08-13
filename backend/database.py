@@ -5,3 +5,4 @@ from sqlalchemy.ext.declarative import declarative_base
 URL_DATABASE="sqlite:///./finance.db"
 engine=create_engine(URL_DATABASE, connect_args={"check_same_thread":False})
 SessionLocal=sessionmaker(bind=engine, autoflush=False, autocommit=False)
+Base=declarative_base()
