@@ -1,3 +1,4 @@
 /env
 /frontend/finance_app/node_modules
 /backend/finance.db
+/backend/__pycache__
